@@ -1,0 +1,156 @@
+{
+  "annotation": {
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/platforms/GPL13nnn/GPL13158/annot/GPL13158.annot.gz",
+    "local": "cache/GPL13158.annot.gz",
+    "sha256": "d9eddd653c200c9ac1b282b441079a19e890914929b35792a4e99ce4eba3b0d0"
+  },
+  "candidate_fto_probes": [
+    "209702_PM_at"
+  ],
+  "studies": {
+    "GSE206285": {
+      "total_samples": 568,
+      "uc_samples_all_visits": 550,
+      "uc_baseline": 550,
+      "visits": {
+        "WEEK I-0": 550
+      },
+      "endpoint": "mucosal healing at week 8",
+      "eligible_label_count": 542,
+      "duplicate_baseline_subjects": {},
+      "conflicting_subjects_across_visits": [],
+      "baseline_missing_subject_count": 0,
+      "baseline_arms": {
+        "Placebo IV": {
+          "yes": 27,
+          "no": 157,
+          "missing": 2
+        },
+        "Ustekinumab 130 mg IV": {
+          "yes": 31,
+          "no": 145,
+          "missing": 4
+        },
+        "Ustekinumab 6 mg/kg (260 mg)": {
+          "yes": 6,
+          "no": 23,
+          "missing": 0
+        },
+        "Ustekinumab 6 mg/kg (390 mg)": {
+          "yes": 9,
+          "no": 102,
+          "missing": 2
+        },
+        "Ustekinumab 6 mg/kg (520 mg)": {
+          "yes": 10,
+          "no": 32,
+          "missing": 0
+        }
+      },
+      "sources": [
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE206nnn/GSE206285/matrix/GSE206285_series_matrix.txt.gz",
+          "local": "cache/GSE206285.header.txt",
+          "sha256": "b78b193624734fe498b0b92bf76ea9384bc18740f7fbd0875931539713361b9d"
+        },
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE206nnn/GSE206285/suppl/GSE206285_additional_sample_metadata.tsv.gz",
+          "local": "cache/GSE206285_additional_sample_metadata.tsv.gz",
+          "sha256": "3b4ef2e061af0338e4e9194bd2652e91356bc2768056157f7dc529c23d8c8649"
+        },
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE206nnn/GSE206285/matrix/GSE206285_series_matrix.txt.gz",
+          "local": "cache/GSE206285.f026e7639afe.fto.json",
+          "sha256": "5f2d55def2634fa08ec7832dd75689d99bcf0aeac7b1ea988af36e34af1233a1"
+        }
+      ],
+      "supplement": {
+        "rows": 568,
+        "matched": 568,
+        "fields": [
+          "Accession",
+          "Field[CRP]",
+          "Field[Calprotectin]",
+          "Field[Mayo_score]",
+          "Field[Disease_duration]",
+          "Field[Anti_TNF_history]",
+          "Field[Neutrophils_LP]",
+          "Field[Neutrophils_Epithelium]"
+        ]
+      },
+      "fto": {
+        "209702_PM_at": {
+          "row_found": true,
+          "finite_in_eligible_samples": 542,
+          "range": [
+            5.0228,
+            8.2549
+          ],
+          "sd": 0.50117948055979
+        }
+      },
+      "covariate_missing_in_matched": {
+        "Field[Anti_TNF_history]": 0,
+        "Field[CRP]": 5,
+        "Field[Calprotectin]": 38,
+        "Field[Disease_duration]": 0,
+        "Field[Mayo_score]": 0,
+        "Field[Neutrophils_Epithelium]": 53,
+        "Field[Neutrophils_LP]": 53
+      }
+    },
+    "GSE92415": {
+      "total_samples": 183,
+      "uc_samples_all_visits": 162,
+      "uc_baseline": 87,
+      "visits": {
+        "Week 0": 87,
+        "Week 6": 75
+      },
+      "endpoint": "wk6response",
+      "eligible_label_count": 87,
+      "duplicate_baseline_subjects": {},
+      "conflicting_subjects_across_visits": [],
+      "baseline_missing_subject_count": 0,
+      "baseline_arms": {
+        "Placebo": {
+          "yes": 11,
+          "no": 17,
+          "missing": 0
+        },
+        "golimumab": {
+          "yes": 32,
+          "no": 27,
+          "missing": 0
+        }
+      },
+      "sources": [
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE92nnn/GSE92415/matrix/GSE92415_series_matrix.txt.gz",
+          "local": "cache/GSE92415.header.txt",
+          "sha256": "0af3ad75875bef4f2cd8e4b1059a4832cb6e9e5d95b029979487a79a6d807478"
+        },
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE92nnn/GSE92415/matrix/GSE92415_series_matrix.txt.gz",
+          "local": "cache/GSE92415.f026e7639afe.fto.json",
+          "sha256": "99435e69b3a3704dd2604280f62e5df1c1fd6a5eb1f5b54888e39d66bbc72277"
+        }
+      ],
+      "fto": {
+        "209702_PM_at": {
+          "row_found": true,
+          "finite_in_eligible_samples": 87,
+          "range": [
+            8.6379,
+            10.6357
+          ],
+          "sd": 0.3017291223108366
+        }
+      },
+      "covariate_missing_in_matched": {
+        "age": 0,
+        "mayo score": 0
+      }
+    }
+  }
+}

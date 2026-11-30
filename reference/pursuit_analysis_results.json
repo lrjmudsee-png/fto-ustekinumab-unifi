@@ -1,0 +1,114 @@
+{
+  "accession": "GSE92415",
+  "probe": "209702_PM_at",
+  "endpoint": "wk6response",
+  "software": {
+    "python": "3.13.2",
+    "numpy": "2.3.2",
+    "scipy": "1.16.1"
+  },
+  "inputs_sha256": {
+    "cache/GSE92415.header.txt": "0af3ad75875bef4f2cd8e4b1059a4832cb6e9e5d95b029979487a79a6d807478",
+    "cache/GSE92415.f026e7639afe.fto.json": "99435e69b3a3704dd2604280f62e5df1c1fd6a5eb1f5b54888e39d66bbc72277",
+    "matched_samples.json": "a993d23db6fc1212ebb30efff97e1784bd1c1250e46f0d4e9bbae4138cde2a24",
+    "PURSUIT跨药物分析方案.md": "d2dbe1e2e5805091e7d68cd47f3bc1ec12e0eda93c02c4c14eb79d1a53fb60f8"
+  },
+  "population": {
+    "total_sample_records": 183,
+    "uc_baseline": 87,
+    "arm_outcomes": {
+      "Placebo": {
+        "yes": 11,
+        "no": 17,
+        "missing": 0
+      },
+      "golimumab": {
+        "yes": 32,
+        "no": 27,
+        "missing": 0
+      }
+    }
+  },
+  "fto": {
+    "mean": 10.123464367816092,
+    "sample_sd": 0.3017291223108366,
+    "common_support": [
+      9.7257,
+      10.4817
+    ]
+  },
+  "primary": {
+    "n": 87,
+    "events": 43,
+    "interaction": {
+      "log_or": 0.83506667820604,
+      "se": 0.6467352453344277,
+      "or": 2.304967734276704,
+      "low": 0.6488776439456116,
+      "high": 8.187793655134778,
+      "p": 0.19663319369526966
+    },
+    "max_abs_score": 2.994271497414047e-13,
+    "likelihood_ratio": 1.7849953682084276,
+    "likelihood_ratio_p": 0.18153711847159765
+  },
+  "mayo_adjusted": {
+    "n": 87,
+    "events": 43,
+    "interaction": {
+      "log_or": 0.9566526758669511,
+      "se": 0.6630032457452731,
+      "or": 2.602968893957184,
+      "low": 0.7097731923133663,
+      "high": 9.545932610987247,
+      "p": 0.14904639412984397
+    },
+    "max_abs_score": 2.5011104298755527e-12
+  },
+  "quartiles": {
+    "p25": {
+      "fto": 9.9616,
+      "placebo": 0.4982119930782837,
+      "placebo_low": 0.2794027128998535,
+      "placebo_high": 0.7177082746871191,
+      "golimumab": 0.5516894256844374,
+      "golimumab_low": 0.40923616380922784,
+      "golimumab_high": 0.6861372645749921,
+      "rd": 0.053477432606153674,
+      "rd_low": -0.221211550579965,
+      "rd_high": 0.32816641579227235,
+      "within_common_support": true
+    },
+    "p50": {
+      "fto": 10.1915,
+      "placebo": 0.3327617363948147,
+      "placebo_low": 0.17060815576092903,
+      "placebo_high": 0.5473284647444773,
+      "golimumab": 0.5387229828627268,
+      "golimumab_low": 0.409354946797169,
+      "golimumab_high": 0.6630773072359679,
+      "rd": 0.20596124646791208,
+      "rd_low": -0.02958056333635181,
+      "rd_high": 0.441503056272176,
+      "within_common_support": true
+    },
+    "p75": {
+      "fto": 10.34225,
+      "placebo": 0.24099567883975614,
+      "placebo_low": 0.08247610121470739,
+      "placebo_high": 0.5286468738069631,
+      "golimumab": 0.5301909796446583,
+      "golimumab_low": 0.37984985003958044,
+      "golimumab_high": 0.6752456717033939,
+      "rd": 0.2891953008049022,
+      "rd_low": 0.012694541891071165,
+      "rd_high": 0.5656960597187333,
+      "within_common_support": true
+    }
+  },
+  "risk_difference_change_p75_minus_p25": {
+    "rd": 0.23571786819874851,
+    "low": -0.10753148330067086,
+    "high": 0.5789672196981679
+  }
+}
